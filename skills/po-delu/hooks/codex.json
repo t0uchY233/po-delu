@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$HOME/.agents/skills/po-delu/hooks/po-delu.mjs\"",
+            "timeout": 5,
+            "additionalContextLimit": 5000,
+            "statusMessage": "Загружаю правила «По делу»"
+          }
+        ]
+      }
+    ]
+  }
+}
